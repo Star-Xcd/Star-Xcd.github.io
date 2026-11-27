@@ -12,7 +12,7 @@ I received my B.Eng. in Automation from Tsinghua University, where I worked with
 
 My research focuses on physics-grounded robot learning for dexterous, contact-rich manipulation and building full-stack real-world robotic systems. I am particularly interested in how diverse multisensory data and physical interaction can help robots learn skills that are reliable and generalize to complex real-world tasks.
 
-My interest in robotics started when I participated in the [FIRST Robotics Competition](https://www.firstinspires.org/robotics/frc) (Team 6907) during high school.
+My interest in robotics started when I participated in the [FIRST Robotics Competition](https://www.firstinspires.org/robotics/frc) ([Team 6907](https://www.thebluealliance.com/team/6907)) during high school.
 
 ## Research Interests
 
