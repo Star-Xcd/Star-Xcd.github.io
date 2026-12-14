@@ -88,6 +88,11 @@ My primary interests focus on bridging the gap between human dexterity and robot
   </div>
 </div>
 
+## Service
+
+- Reviewer, RSS 2027
+- Reviewer, CoRL 2026 Roboletics Workshop
+
 ## Contact
 
 I'm always interested in discussing robotics, AI, and any topics you feel interetsed and wanna talk about. Feel free to reach out via [email](mailto:cxin34@gatech.edu)!
