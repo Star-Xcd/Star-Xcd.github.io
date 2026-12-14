@@ -15,7 +15,7 @@ excerpt: "Publications and selected research projects by Chendong Xin."
 
   <article class="research-item" data-scope="major">
     <img class="research-item__teaser" src="{{ '/assets/images/cr-dagger-teaser.png' | relative_url }}" width="1431" height="495" alt="CR-DAgger overview showing human motion and force corrections, the residual policy update, and robot deployment for book and belt manipulation.">
-    <div>
+    <div class="research-item__details">
       <h2><a href="https://compliant-residual-dagger.github.io/">Compliant Residual DAgger: Improving Real-World Contact-Rich Manipulation with Human Corrections</a></h2>
       <p class="research-item__authors">Xiaomeng Xu*, Yifan Hou*, <strong>Chendong Xin</strong>, Zeyi Liu, and Shuran Song</p>
       <p class="research-item__venue"><strong>International Journal of Robotics Research, 2026</strong> · Human-to-Robot Workshop at CoRL 2025, Best Paper</p>
@@ -29,7 +29,7 @@ excerpt: "Publications and selected research projects by Chendong Xin."
       <source src="{{ '/assets/videos/retargeting-teaser-5x.mp4' | relative_url }}" type="video/mp4">
       <a href="{{ '/assets/videos/retargeting-teaser-5x.mp4' | relative_url }}">Watch the dexterous retargeting demonstration at 5× speed</a>
     </video>
-    <div>
+    <div class="research-item__details">
       <h2><a href="https://mingrui-yu.github.io/retargeting/">Analyzing Key Objectives in Human-to-Robot Retargeting for Dexterous Manipulation</a></h2>
       <p class="research-item__authors"><strong>Chendong Xin*</strong>, Mingrui Yu*, Yongpeng Jiang, Zhefeng Zhang, and Xiang Li</p>
       <p class="research-item__venue"><strong>IEEE Robotics and Automation Practice, 2025</strong> · ICRA 2025 Workshop on Handy Moves</p>
@@ -40,7 +40,7 @@ excerpt: "Publications and selected research projects by Chendong Xin."
 
   <article class="research-item" data-scope="all" hidden>
     <img class="research-item__teaser" src="{{ '/assets/images/rgmc-figure-1.png' | relative_url }}" width="978" height="548" loading="lazy" alt="RGMC system overview showing the UR5 arm and its hybrid gripper, suction cup, and electromagnet picking objects from clutter.">
-    <div>
+    <div class="research-item__details">
       <h2><a href="https://drive.google.com/file/d/1JeVUZnuA85vtoRfEPpvAHd7XtUSx0bg3/view">Hybrid Gripper and Adaptive Strategy for Robust Grasping in Clutter: RGMC Champion Solution</a></h2>
       <p class="research-item__authors">Shihefeng Wang*, <strong>Chendong Xin*</strong>, Zhefeng Zhang, Gongrui Ma, and Xiang Li</p>
       <p class="research-item__venue"><strong>1st Place, ICRA 2025 RGMC Picking-in-Clutter Track</strong> · IROS 2025 Workshop on Benchmarking via Competitions in Robotic Grasping and Manipulation</p>

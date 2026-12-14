@@ -118,11 +118,10 @@
 }
 
 /* Unified research list. */
-.research-list { max-width: 900px; }
 .research-filter {
   display: flex;
   gap: .45rem;
-  margin: .35rem 0 2.4rem;
+  margin: .35rem 0 1.35rem;
 }
 .research-filter__button {
   background: transparent;
@@ -144,15 +143,14 @@
 .research-item {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
-  align-items: start;
-  border-top: 1px solid #d8dfdc;
-  padding: 1.8rem 0 2rem;
+  gap: .85rem;
+  margin-bottom: 1.8rem;
 }
-@media (min-width: 700px) {
+@media (min-width: 768px) {
   .research-item {
-    grid-template-columns: minmax(0, 26%) minmax(0, 1fr);
-    gap: 1.25rem;
+    grid-template-columns: minmax(0, min(34%, 360px)) minmax(0, 1fr);
+    gap: 1.35rem;
+    align-items: center;
   }
 }
 .research-item[hidden] { display: none; }
@@ -168,34 +166,35 @@ img.research-item__teaser {
   aspect-ratio: auto;
   height: auto;
 }
-.research-item h2 {
+.page__content .research-item h2 {
   border: 0;
-  font-size: 1.18em;
-  line-height: 1.35;
-  margin: 0 0 .65rem;
+  font-size: 1.1em;
+  font-weight: 650;
+  line-height: 1.3;
+  margin: 0 0 .28em;
   padding: 0;
 }
 .research-item h2 a { color: #243c34; text-decoration: none; }
 .research-item h2 a:hover { color: #3d7563; text-decoration: underline; }
-.research-item__authors,
-.research-item__venue {
-  line-height: 1.55;
-  margin: .2rem 0;
+.page__content .research-item__details > p {
+  line-height: 1.42;
+  margin: 0;
+}
+.page__content .research-item__details > p + p {
+  margin-top: .15em;
 }
 .research-item__venue { color: #53625c; }
-.research-item__links {
+.page__content .research-item__details > .research-item__links {
   display: flex;
   flex-wrap: wrap;
-  font-size: .73em;
-  gap: .45rem;
-  margin: .75rem 0;
+  font-size: .88em;
+  column-gap: .5em;
 }
 .research-item__links a { font-weight: 600; text-decoration: none; }
 .research-item__links span { color: #9ba6a1; }
-.research-item__tldr {
-  color: #46534d;
-  line-height: 1.6;
-  margin: .7rem 0 0;
+.page__content .research-item__details > .research-item__tldr {
+  color: #53625c;
+  margin-top: .65em;
 }
 .research-note { color: #77827d; font-size: .68em; }
 
