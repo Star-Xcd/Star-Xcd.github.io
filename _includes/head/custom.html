@@ -108,6 +108,15 @@
 }
 
 /* Unified research list. */
+.research-page .page__title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 .research-list { max-width: 900px; }
 .research-filter {
   display: flex;
@@ -136,14 +145,6 @@
   padding: 1.8rem 0 2rem;
 }
 .research-item[hidden] { display: none; }
-.research-item__type {
-  color: #718078;
-  font-size: .66em;
-  font-weight: 600;
-  letter-spacing: .09em;
-  margin: 0 0 .6rem;
-  text-transform: uppercase;
-}
 .research-item h2 {
   border: 0;
   font-size: 1.18em;
