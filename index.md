@@ -1,7 +1,7 @@
 ---
 layout: single
 author_profile: true
-classes: wide home-page
+classes: wide compact-content
 ---
 
 I'm Chendong Xin, a first-year Ph.D. student in Robotics at the Georgia Institute of Technology, where I work with Prof. [Danfei Xu](https://faculty.cc.gatech.edu/~danfei/).
