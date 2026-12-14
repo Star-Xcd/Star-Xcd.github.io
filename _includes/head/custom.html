@@ -185,13 +185,17 @@
 }
 
 /* School affiliations on the home page. */
-.affiliation-list { margin: 1.2rem 0 2.4rem; }
+.affiliation-list {
+  display: grid;
+  gap: 1.7rem 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  margin: 1.2rem 0 2.4rem;
+}
 .affiliation-card {
   align-items: flex-start;
   display: grid;
   gap: 1.25rem;
   grid-template-columns: 76px minmax(0, 1fr);
-  margin-bottom: 1.7rem;
 }
 .affiliation-card__logo {
   align-items: center;
