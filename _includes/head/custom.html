@@ -23,6 +23,16 @@
   font-size: .9em;
 }
 
+.hide-page-title .page__title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* Elsewhere — a quiet, personal B-side to the academic site. */
 .bside {
   --bside-ink: #28342f;
@@ -108,15 +118,6 @@
 }
 
 /* Unified research list. */
-.research-page .page__title {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
 .research-list { max-width: 900px; }
 .research-filter {
   display: flex;

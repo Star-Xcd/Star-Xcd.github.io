@@ -3,7 +3,7 @@ title: "Elsewhere"
 permalink: /elsewhere/
 layout: single
 author_profile: true
-classes: wide compact-content
+classes: wide compact-content hide-page-title
 excerpt: "The B-side of Chendong Xin — life beyond papers, robots, and the lab."
 ---
 

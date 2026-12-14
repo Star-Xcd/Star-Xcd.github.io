@@ -3,7 +3,7 @@ title: "Research"
 permalink: /research/
 layout: single
 author_profile: true
-classes: wide compact-content research-page
+classes: wide compact-content hide-page-title
 excerpt: "Publications and selected research projects by Chendong Xin."
 ---
 
