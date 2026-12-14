@@ -10,7 +10,7 @@ excerpt: "The B-side of Chendong Xin — life beyond papers, robots, and the lab
 <div class="bside">
   <header class="bside__intro">
     <p class="bside__eyebrow">THE B-SIDE</p>
-    <p class="bside__lede">Away from robots and papers, I spend my time with music, films, football, and the outdoors.</p>
+    <p class="bside__lede">Away from robots and papers, I spend my time with music, films, soccer, and the outdoors.</p>
   </header>
 
   <section class="bside__entry">
@@ -28,7 +28,7 @@ excerpt: "The B-side of Chendong Xin — life beyond papers, robots, and the lab
   </section>
 
   <section class="bside__entry">
-    <h2>Football</h2>
+    <h2>Soccer</h2>
     <p>I enjoy playing soccer and have been a loyal Liverpool supporter <a class="bside__lfc" href="https://www.liverpoolfc.com/" target="_blank" rel="noopener noreferrer" aria-label="Liverpool FC"><img src="/assets/images/liver-bird.svg" alt="Liverpool Liver Bird"></a> since 2017. My favourite player is Mohamed Salah.</p>
   </section>
 
