@@ -35,8 +35,4 @@ excerpt: "The B-side of Chendong Xin — life beyond papers, robots, and the lab
     <h2>Outdoors</h2>
     <p>I love nature and travelling. When travelling, I enjoy stepping away from familiar routines, spending time outdoors, and discovering new places at a slower pace.</p>
   </section>
-
-  <footer class="bside__footer">
-    <p>This page will grow slowly as my life does!</p>
-  </footer>
 </div>
